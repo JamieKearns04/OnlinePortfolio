@@ -703,6 +703,62 @@ section {
 }
 
 
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.experience-location {
+    color: var(--text-grey);
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.experience-type {
+    background: rgba(56, 103, 255, 0.15);
+    color: var(--light-blue);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.experience-responsibilities {
+    color: var(--text-grey);
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.experience-responsibilities li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.experience-tags span {
+    background: var(--section-background);
+    border: 1px solid var(--border-colour);
+    color: var(--light-blue);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 576px) {
+    .experience-header {
+        flex-direction: column;
+    }
+}
+
+
 /* =========================================
    9. SKILLS SECTION
 ========================================= */
