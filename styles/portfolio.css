@@ -617,10 +617,9 @@ section {
 .experience-timeline::before {
     content: "";
     position: absolute;
-    left: 145px;
+    left: 147px;
     top: 0;
     bottom: 0;
-
     width: 2px;
     background-color: var(--primary-blue);
 }
@@ -639,6 +638,8 @@ section {
     font-weight: 700;
     padding-top: 25px;
     text-align: right;
+    white-space: nowrap;
+    justify-self: end;
 }
 
 .experience-card {
@@ -652,16 +653,13 @@ section {
 .experience-card::before {
     content: "";
     position: absolute;
-
     width: 14px;
     height: 14px;
-
     background-color: var(--primary-blue);
     border: 3px solid var(--background);
     border-radius: 50%;
-
-    left: -68px;
-    top: 28px;
+    left: -50px;
+    top: 26px;
 }
 
 .experience-card h3 {
