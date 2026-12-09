@@ -1,0 +1,449 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+:root {
+    --background: #090d18;
+    --secondary-background: #10182b;
+    --primary-blue: #3867ff;
+    --light-blue: #7695ff;
+    --text-white: #f5f7ff;
+    --text-grey: #aab4ca;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background);
+    color: var(--text-white);
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background-color: rgba(9, 13, 24, 0.96);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    font-style: italic;
+    color: white;
+}
+
+.logo span {
+    color: var(--primary-blue);
+}
+
+.navbar-nav {
+    gap: 20px;
+}
+
+.nav-link {
+    color: #c4cce0 !important;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--light-blue) !important;
+}
+
+.nav-link i {
+    margin-right: 5px;
+}
+
+.download-nav {
+    border: 1px solid var(--primary-blue);
+    border-radius: 30px;
+    padding: 9px 22px;
+    color: var(--light-blue);
+    transition: 0.3s;
+}
+
+.download-nav:hover {
+    background-color: var(--primary-blue);
+    color: white;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    min-height: calc(100vh - 75px);
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 90% 15%,rgba(38, 82, 200, 0.35), transparent 35%),
+        radial-gradient(circle at 5% 10%, rgba(49, 73, 145, 0.25), transparent 35%),
+        var(--background);
+
+    padding: 65px 0 30px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-container {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 30px;
+
+    padding: 5px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary-blue),
+        #9cafff,
+        var(--primary-blue)
+    );
+
+    box-shadow: 0 0 25px rgba(56, 103, 255, 0.5);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid var(--background);
+}
+
+
+/* =========================
+   INTRODUCTION TEXT
+========================= */
+
+.intro-label {
+    display: inline-block;
+
+    padding: 10px 25px;
+    margin-bottom: 12px;
+
+    border: 1px solid rgba(125, 150, 255, 0.3);
+    border-radius: 30px;
+
+    background-color: rgba(75, 100, 180, 0.15);
+
+    color: #c4d0ff;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.hero-title {
+    font-size: clamp(42px, 6vw, 82px);
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin-bottom: 5px;
+}
+
+.hero-subtitle {
+    font-size: clamp(25px, 3vw, 40px);
+    font-weight: 600;
+
+    background: linear-gradient(
+        90deg,
+        var(--primary-blue),
+        #a4b7ff
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.title-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    margin: 25px auto;
+    max-width: 470px;
+
+    color: var(--primary-blue);
+    font-size: 25px;
+}
+
+.title-divider span {
+    height: 2px;
+    flex: 1;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--primary-blue)
+    );
+}
+
+.title-divider span:last-child {
+    background: linear-gradient(
+        90deg,
+        var(--primary-blue),
+        transparent
+    );
+}
+
+.hero-description {
+    max-width: 750px;
+    margin: 0 auto;
+
+    color: var(--text-grey);
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.main-btn {
+    min-width: 270px;
+    padding: 17px 25px;
+
+    border-radius: 40px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.main-btn i {
+    margin-right: 10px;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-primary:hover {
+    background-color: #244fd8;
+    border-color: #244fd8;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(56, 103, 255, 0.35);
+}
+
+.explore-btn {
+    border: 2px solid var(--primary-blue);
+}
+
+.explore-btn:hover {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   QUICK INFORMATION
+========================= */
+
+.quick-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 45px auto 0;
+    padding: 25px 0;
+
+    max-width: 950px;
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+    flex: 1;
+
+    padding: 5px 20px;
+}
+
+.info-item:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.25);
+}
+
+.info-item > i {
+    font-size: 35px;
+    color: var(--primary-blue);
+}
+
+.info-item h6 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.info-item p {
+    color: var(--text-grey);
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* =========================
+   SCROLL INDICATOR
+========================= */
+
+.scroll-indicator {
+    margin-top: 25px;
+    color: var(--text-grey);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.scroll-indicator p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.scroll-indicator i:first-of-type {
+    font-size: 28px;
+    color: var(--light-blue);
+}
+
+.scroll-indicator i:last-of-type {
+    color: var(--primary-blue);
+    font-size: 18px;
+    animation: bounce 1.5s infinite;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        gap: 5px;
+        padding: 15px 0;
+    }
+
+    .download-nav {
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .hero-section {
+        padding-top: 45px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .profile-container {
+        width: 175px;
+        height: 175px;
+    }
+
+    .hero-title {
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-btn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .quick-info {
+        flex-direction: column;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .info-item {
+        justify-content: flex-start;
+        padding: 10px 20px;
+    }
+
+    .info-item:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+        padding-bottom: 20px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .intro-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .profile-container {
+        width: 150px;
+        height: 150px;
+    }
+
+}
