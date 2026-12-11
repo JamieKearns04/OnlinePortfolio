@@ -443,17 +443,17 @@ section {
 }
 
 .grade-a {
-    background-color: rgba(46, 204, 113, 0.15);
+    background-color: rgba(13, 243, 109, 0.15);
     color: #8ed5a5;
 }
 
 .grade-b {
-    background-color: rgba(56, 103, 255, 0.15);
+    background-color: rgba(255, 193, 7, 0.336);
     color: #91aaff;
 }
 
 .grade-c {
-    background-color: rgba(255, 193, 7, 0.15);
+    background-color: rgba(247, 9, 9, 0.15);
     color: #ffd166;
 }
 
