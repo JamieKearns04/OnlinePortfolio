@@ -899,7 +899,7 @@ section {
     transition: 0.3s;
 }
 
-.interest-card:hover {
+.interest-card:hover, .licence-note:hover {
     transform: translateY(-7px);
     border-color: var(--primary-blue);
 }
@@ -937,6 +937,7 @@ section {
 
     color: var(--light-blue);
     font-weight: 600;
+    transition: 0.3s;
 }
 
 .licence-note i {
