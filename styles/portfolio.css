@@ -443,18 +443,51 @@ section {
 }
 
 .grade-a {
-    background-color: rgba(13, 243, 109, 0.15);
+    background-color: rgba(13, 243, 109, 0.308);
     color: #8ed5a5;
 }
 
-.grade-b {
-    background-color: rgba(255, 193, 7, 0.336);
+.grade-bPlus {
+    background-color: rgba(201, 255, 7, 0.247);
     color: #91aaff;
 }
 
-.grade-c {
-    background-color: rgba(247, 9, 9, 0.15);
+.grade-b {
+    background-color: rgba(247, 163, 8, 0.336);
+    color: #91aaff;
+}
+
+.grade-cPlus {
+    background-color: rgba(247, 76, 9, 0.349);
     color: #ffd166;
+}
+
+.grade-c {
+    background-color: rgba(247, 9, 9, 0.349);
+    color: #ffd166;
+}
+
+.project-link {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 5px 10px;
+
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    color: #8b9cff;
+    background-color: rgba(91, 110, 255, 0.12);
+
+    border: 1px solid rgba(91, 110, 255, 0.3);
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.project-link:hover {
+    background-color: #536dfe;
+    color: white;
+    border-color: #536dfe;
 }
 
 
