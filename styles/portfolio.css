@@ -1193,4 +1193,8 @@ section {
         gap: 18px;
     }
 
+    .experience-date {
+        font-size: 10px;
+    }
+
 }
