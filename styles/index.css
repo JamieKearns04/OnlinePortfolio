@@ -21,8 +21,15 @@ body {
     font-family: 'Inter', sans-serif;
     background-color: var(--background);
     color: var(--text-white);
+
+    opacity: 1;
+    transition: opacity 0.4s ease;
 }
 
+/* Fade out effect */
+body.fade-out {
+    opacity: 0;
+}
 
 /* =========================
    NAVBAR

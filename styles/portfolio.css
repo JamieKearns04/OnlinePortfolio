@@ -32,6 +32,21 @@ body {
     background-color: var(--background);
     color: var(--text-white);
     overflow-x: hidden;
+
+    opacity: 0;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+
+/* Scroll Effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 a {
@@ -637,10 +652,7 @@ section {
 }
 
 
-/* =========================================
-   8. EXPERIENCE SECTION
-========================================= */
-
+/* Experience Section */
 .experience-timeline {
     max-width: 900px;
     margin: 0 auto;
