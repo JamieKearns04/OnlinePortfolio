@@ -23,7 +23,9 @@ body {
     color: var(--text-white);
 
     opacity: 1;
-    transition: opacity 0.4s ease;
+    transition: opacity 0.6s ease;
+
+    margin-bottom: 10px;
 }
 
 /* Fade out effect */
@@ -31,10 +33,7 @@ body.fade-out {
     opacity: 0;
 }
 
-/* =========================
-   NAVBAR
-========================= */
-
+/* Navbar */
 .navbar {
     background-color: rgba(9, 13, 24, 0.96);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -88,10 +87,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   HERO SECTION
-========================= */
-
+/* Hero Section */
 .hero-section {
     min-height: calc(100vh - 75px);
     position: relative;
@@ -111,10 +107,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   PROFILE IMAGE
-========================= */
-
+/* Profile Image */
 .profile-container {
     width: 220px;
     height: 220px;
@@ -142,10 +135,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   INTRODUCTION TEXT
-========================= */
-
+/* Introduction Text */
 .intro-label {
     display: inline-block;
 
@@ -220,11 +210,7 @@ body.fade-out {
     line-height: 1.7;
 }
 
-
-/* =========================
-   HERO BUTTONS
-========================= */
-
+/* Hero Buttons */
 .hero-buttons {
     display: flex;
     justify-content: center;
@@ -274,10 +260,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   QUICK INFORMATION
-========================= */
-
+/* Quick Information */
 .quick-info {
     display: flex;
     justify-content: center;
@@ -323,10 +306,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   SCROLL INDICATOR
-========================= */
-
+/* Scroll Indicator */
 .scroll-indicator {
     margin-top: 25px;
     color: var(--text-grey);
@@ -353,10 +333,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   ANIMATIONS
-========================= */
-
+/* Animations */
 @keyframes bounce {
 
     0%,
@@ -370,10 +347,7 @@ body.fade-out {
 }
 
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
+/* Responsive Design */
 @media (max-width: 991px) {
 
     .navbar-nav {
