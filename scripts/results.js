@@ -1,8 +1,4 @@
-
-// =========================================
-// 1. RESULTS SWITCHER
-// =========================================
-
+// Results Year Switcher
 function showResults(year) {
     document.getElementById("year1Results").classList.add("d-none");
     document.getElementById("year2Results").classList.add("d-none");
@@ -16,19 +12,3 @@ function showResults(year) {
     document.getElementById(`year${year}Button`).classList.add("active");
 }
 
-
-// =========================================
-// 2. AUTOMATIC FOOTER YEAR
-// =========================================
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const yearElement = document.getElementById("currentYear");
-
-    if (yearElement) {
-
-        yearElement.textContent = new Date().getFullYear();
-
-    }
-
-});
