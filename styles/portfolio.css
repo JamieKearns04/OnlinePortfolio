@@ -900,7 +900,8 @@ section {
     transition: 0.3s;
 }
 
-.interest-card:hover, .licence-note:hover {
+.interest-card:hover,
+.licence-note:hover {
     transform: translateY(-7px);
     border-color: var(--primary-blue);
 }
@@ -1105,6 +1106,7 @@ section {
         padding: 75px 0;
     }
 
+
 }
 
 @media (max-width: 768px) {
@@ -1160,6 +1162,39 @@ section {
         padding: 45px 20px;
     }
 
+    /* Prevent horizontal scrolling on mobile */
+    html,
+    body {
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    /* Ensure images don't exceed their containers */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Prevent elements from exceeding the viewport */
+    .container,
+    .container-fluid {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .project-image:not(.woodwork-images) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .project-image:not(.woodwork-images) img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
 }
 
 @media (max-width: 480px) {
